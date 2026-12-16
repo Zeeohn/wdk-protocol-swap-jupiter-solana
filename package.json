@@ -10,6 +10,14 @@
     "solana"
   ],
   "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zeeohn/wdk-protocol-swap-jupiter-solana.git"
+  },
+  "homepage": "https://github.com/Zeeohn/wdk-protocol-swap-jupiter-solana#readme",
+  "bugs": {
+    "url": "https://github.com/Zeeohn/wdk-protocol-swap-jupiter-solana/issues"
+  },
   "private": true,
   "main": "index.js",
   "type": "module",

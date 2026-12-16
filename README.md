@@ -16,8 +16,10 @@ The module implements the WDK `SwapProtocol` interface, the same one the Velora 
 
 ## Install
 
+The package is not on npm yet. Install it from GitHub:
+
 ```bash
-npm install wdk-protocol-swap-jupiter-solana @tetherto/wdk-wallet-solana
+npm install github:Zeeohn/wdk-protocol-swap-jupiter-solana @tetherto/wdk-wallet-solana
 ```
 
 ## Use
