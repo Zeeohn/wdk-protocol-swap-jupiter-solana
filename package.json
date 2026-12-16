@@ -1,0 +1,59 @@
+{
+  "name": "wdk-protocol-swap-jupiter-solana",
+  "version": "0.1.0",
+  "description": "Jupiter token swap module for WDK (Wallet Development Kit), for Solana wallet accounts.",
+  "keywords": [
+    "wdk",
+    "protocol",
+    "swap",
+    "jupiter",
+    "solana"
+  ],
+  "license": "Apache-2.0",
+  "private": true,
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "build:types": "tsc",
+    "lint": "standard",
+    "lint:fix": "standard --fix",
+    "test": "cross-env NODE_OPTIONS=--experimental-vm-modules jest",
+    "test:coverage": "cross-env NODE_OPTIONS=--experimental-vm-modules jest --coverage"
+  },
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "bare": "./bare.js",
+      "default": "./index.js"
+    },
+    "./package": {
+      "default": "./package.json"
+    }
+  },
+  "standard": {
+    "ignore": [
+      "bare.js",
+      "types/**"
+    ],
+    "env": [
+      "jest"
+    ]
+  },
+  "dependencies": {
+    "@solana/addresses": "8.3.0",
+    "@solana/codecs-strings": "8.3.0",
+    "@solana/transaction-messages": "8.3.0",
+    "@solana/transactions": "8.3.0",
+    "@tetherto/wdk-wallet": "1.0.0-beta.28",
+    "bare-wdk-runtime": "3.0.2"
+  },
+  "devDependencies": {
+    "@tetherto/wdk": "1.0.0-beta.24",
+    "@tetherto/wdk-policies": "1.0.0-beta.3",
+    "@tetherto/wdk-wallet-solana": "1.0.0-beta.24",
+    "cross-env": "10.1.0",
+    "jest": "30.4.2",
+    "standard": "17.1.2",
+    "typescript": "5.8.3"
+  }
+}
